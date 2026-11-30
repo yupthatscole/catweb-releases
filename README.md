@@ -21,7 +21,7 @@ it’s purple, has a cat, blocks ads, and actually works (most of the time)
 
 check the releases tab for the latest version.
 
-currently v0.0.11 beta, windows only.
+currently v1.0.1 (yayyy) , windows only.
 
 plz share i need more downloads 
 
